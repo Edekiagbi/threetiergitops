@@ -8,8 +8,7 @@
         "secretsmanager:DescribeSecret"
       ],
       "Resource": [
-        "arn:aws:secretsmanager:us-east-1:153372323702:secret:postgresql-secret-9HaTjp",
-        "arn:aws:secretsmanager:us-east-1:153372323702:secret:JWT_SECRET-pTZ9CN"
+        "arn:aws:secretsmanager:us-east-1:153372323702:secret:taskflowadmin-1X5LDn"
       ]
     }
   ]
